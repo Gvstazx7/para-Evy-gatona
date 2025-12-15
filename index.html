@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nosso Natal ❤️</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(180deg, #8b0000, #b30000);
+      color: #fff;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    header {
+      padding: 60px 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+      animation: pulse 2s infinite;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 20px;
+      padding: 30px;
+      margin-bottom: 30px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      animation: fadeIn 2s ease;
+    }
+
+    .card h2 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+      color: #ffdcdc;
+    }
+
+    .card p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 15px 30px;
+      background: #ff4d4d;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: transform 0.3s, background 0.3s;
+    }
+
+    .button:hover {
+      transform: scale(1.1);
+      background: #ff1a1a;
+    }
+
+    footer {
+      padding: 30px 20px;
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+
+    /* Animações */
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Neve */
+    .snowflake {
+      position: fixed;
+      top: -10px;
+      color: #fff;
+      font-size: 1em;
+      user-select: none;
+      animation: fall linear infinite;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(110vh);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🎄 Feliz Natal, Meu Amor ❤️</h1>
+    <p>Um pedacinho do meu coração em forma de site</p>
+  </header>
+
+  <section>
+    <div class="card">
+      <h2>Para Você ✨</h2>
+      <p>
+        Este Natal é ainda mais especial porque tenho você ao meu lado.
+        Cada sorriso seu ilumina meus dias mais do que qualquer luz de Natal.
+        Obrigado(a) por ser meu abraço seguro, meu sorriso favorito e meu amor.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Nossa História 💕</h2>
+      <p>
+        Cada momento ao seu lado é um presente.
+        Que este Natal seja apenas mais um capítulo lindo da nossa história,
+        cheio de amor, risadas e sonhos realizados juntos.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Uma Promessa 🎁</h2>
+      <p>
+        Prometo continuar te amando em todos os dias do ano,
+        não só no Natal. Prometo cuidar, respeitar e fazer de tudo
+        para ver esse sorriso maravilhoso no seu rosto.
+      </p>
+      <a href="#" class="button">Eu te amo ❤️</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>Feito com muito amor 💖 | Nosso Natal</p>
+  </footer>
+
+  <script>
+    function createSnowflake() {
+      const snowflake = document.createElement('div');
+      snowflake.classList.add('snowflake');
+      snowflake.innerHTML = '❄';
+      snowflake.style.left = Math.random() * window.innerWidth + 'px';
+      snowflake.style.animationDuration = 3 + Math.random() * 5 + 's';
+      snowflake.style.fontSize = 10 + Math.random() * 20 + 'px';
+      document.body.appendChild(snowflake);
+
+      setTimeout(() => {
+        snowflake.remove();
+      }, 8000);
+    }
+
+    setInterval(createSnowflake, 200);
+  </script>
+
+</body>
+</html>
